@@ -10,14 +10,14 @@
 
 ## Hi, I am Henry 👋
 
-  - Data Scientist [@IBM](https://www.ibm.com/)
+  - Data Scientist [@IBM Hong Kong](https://www.ibm.com/)
   
   - Member [@LIGO Scientific Collaboration](https://www.ligo.org/)
 
-  - Student of Master of Science in Computer Science [@Georgia Institute of Technology](https://www.gatech.edu/)
+  - Student of MSc in Computer Science [@Georgia Institute of Technology](https://www.gatech.edu/)
 
-  - Graduate of Master of Science in Data Science [@The University of Texas at Austin](https://www.utexas.edu/)
+  - Graduate of MSc in Data Science [@The University of Texas at Austin](https://www.utexas.edu/)
 
-  - Graduate of Physics [@The Chinese University of Hong Kong](https://www.cuhk.edu.hk/) and FinTech [@HKUSPACE](https://hkuspace.hku.hk/)
+  - Graduate of BSc in Physics [@The Chinese University of Hong Kong](https://www.cuhk.edu.hk/) and Advanced Diploma in FinTech [@HKUSPACE](https://hkuspace.hku.hk/)
   
   - Passionate about applied deep/machine learning, Bayesian statistics, and astrophysics
