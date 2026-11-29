@@ -2,1380 +2,1628 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Henry Wong</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/github.png" type="image/x-icon">
+    <title>Henry Wong | Data Scientist / Developer</title>
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./assets/images/github.png" type="image/x-icon">
 
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-        <figure class="avatar-box">
-          <img src="./assets/images/my-icon.png" alt="Henry Wong" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Henry Wong">Henry Wong</h1>
-          <p class="title">Data Scientist / Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Gmail</p>
-              <a href="mailto:wyhwong.cuhk@gmail.com" class="contact-link">wyhwong.cuhk</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-              <address>Hong Kong</address>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="language-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Language</p>
-              <a class="contact-link">Cantonese</a>
-              <a class="contact-link">English</a>
-              <a class="contact-link">Japanese</a>
-              <a class="contact-link">Mandarin</a>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/wyhwong/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://scholar.google.com/citations?user=jQhSO_QAAAAJ&hl=en" class="social-link">
-              <ion-icon name="school-outline"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://inspirehep.net/authors/2862224" class="social-link">
-              <ion-icon name="information-circle-outline"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/wyhwong" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Pub / Talk</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Update</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About</h2>
-        </header>
-
-        <section class="about-text">
-
-          <p>
-            As a data scientist, I build machine learning solutions and optimization models.
-            My past work spans HVAC energy optimization, video analytics, text-to-SQL generation,
-            predictive modeling, anomaly detection, physics-guided machine learning, survival analysis,
-            and schedule optimization in logistic industry.
-          </p>
-
-          <p>
-            In parallel, I contribute to the LIGO Scientific Collaboration,
-            applying Bayesian inference to black-hole astrophysics.
-            My research focuses on parameter estimation of black-hole progenitors,
-            particularly within the pair-instability mass gap.
-            Recently I had the opportunity to speak at PyCon Hong Kong’s 10th anniversary
-            and first vLLM Hong Kong Meetup.
-          </p>
-
-        </section>
-
+    <main>
 
         <!--
-          - service
-        -->
+      - SIDEBAR
+    -->
 
-        <section class="service">
+        <aside class="sidebar" data-sidebar>
 
-          <h3 class="h3 service-title">What I do</h3>
+            <div class="sidebar-info">
 
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-data-science.svg
-                " alt="data science icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data Science</h4>
-                <p class="service-item-text">
-                  Data analytics and modeling for real-world challenges.
-                </p>
-              </div>
-            </li>
+                <figure class="avatar-box">
+                    <img src="./assets/images/my-icon.png" alt="Portrait icon of Henry Wong" width="80">
+                </figure>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-console.svg" alt="development icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Software Development</h4>
-                <p class="service-item-text">
-                  Backend development, cloud integration, and API design.
-                </p>
-              </div>
-            </li>
+                <div class="info-content">
+                    <h1 class="name" title="Henry Wong">Henry Wong</h1>
+                    <p class="title">Data Scientist / Developer</p>
+                </div>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-ai.svg" alt="ai icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">MLOps</h4>
-                <p class="service-item-text">
-                  Pipeline for model training, deployment, and monitoring.
-                </p>
-              </div>
-            </li>
+                <button class="info_more-btn" data-sidebar-btn aria-label="Show contact information">
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-telescope.svg" alt="telescope icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Astrophysics</h4>
-                <p class="service-item-text">
-                  Cool things in the universe that we do not understand well.
-                </p>
-              </div>
-            </li>
-          </ul>
+            </div>
 
-        </section>
+            <div class="sidebar-info_more">
 
-        <section class="skill">
+                <div class="separator"></div>
 
-          <h3 class="h3 skills-title">Major Tech Stack</h3>
+                <ul class="contacts-list">
 
-          <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">IDE: </h5>
-                <data value="80">Visual Studio Code</data>
-              </div>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Language: </h5>
-                <data value="80">Python / SQL</data>
-              </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+                            <a href="mailto:wyhwong.cuhk@gmail.com" class="contact-link">wyhwong.cuhk</a>
+                        </div>
+                    </li>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Tools: </h5>
-                <data value="80">Docker / poetry / git / pylint / mypy / black / isort / pytest / pre-commit / PySpark</data>
-              </div>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Deep Learning: </h5>
-                <data value="80">PyTorch Lightning / PyTorch / Keras</data>
-              </div>
-            </li>
-          </ul>
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+                            <address>Hong Kong</address>
+                        </div>
+                    </li>
 
-          <br>
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="language-outline"></ion-icon>
+                        </div>
 
-          <h3 class="h3 skills-title">Other Technical Skills</h3>
+                        <div class="contact-info">
+                            <p class="contact-title">Languages</p>
+                            <span class="contact-link">Cantonese</span>
+                            <span class="contact-link">English</span>
+                            <span class="contact-link">Japanese</span>
+                            <span class="contact-link">Mandarin</span>
+                        </div>
+                    </li>
 
-          <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Language: </h5>
-                <data value="80">C++ / C / Go / Bash / R / JavaScript</data>
-              </div>
+                </ul>
 
-              <div class="title-wrapper">
-                <h5 class="h5">DevOps: </h5>
-                <data value="80">Podman / ansible / Jenkins / Helm / GitHub Actions</data>
-              </div>
+                <div class="separator"></div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">AWS: </h5>
-                <data value="80">Athena / Redshift / SageMaker / VPC / EMR / Lightsail / Bedrock</data>
-              </div>
-            </li>
-          </ul>
+                <ul class="social-list">
 
-        </section>
+                    <li class="social-item">
+                        <a href="https://www.linkedin.com/in/wyhwong/" class="social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="https://scholar.google.com/citations?user=jQhSO_QAAAAJ&hl=en" class="social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile">
+                            <ion-icon name="school-outline"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="https://inspirehep.net/authors/2862224" class="social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="INSPIRE-HEP profile">
+                            <ion-icon name="information-circle-outline"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="https://github.com/wyhwong" class="social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="GitHub profile">
+                            <ion-icon name="logo-github"></ion-icon>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </aside>
 
         <!--
-          - Button
+      - MAIN CONTENT
+    -->
+
+        <div class="main-content">
+
+            <!--
+        - NAVBAR
+      -->
+
+            <nav class="navbar">
+
+                <ul class="navbar-list">
+
+                    <li class="navbar-item">
+                        <button class="navbar-link active" data-nav-link>About</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Resume</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Research</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Talks</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Portfolio</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link>Updates</button>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!--
+        - ABOUT
+      -->
+
+            <article class="about active" data-page="about">
+
+                <header>
+                    <h2 class="h2 article-title">About</h2>
+                </header>
+
+                <section class="about-text">
+
+                    <p>
+                        I am a data scientist and developer focused on building practical machine learning,
+                        optimization, and software systems. My work spans HVAC energy optimization, video analytics,
+                        text-to-SQL generation, predictive modeling, anomaly detection, physics-guided machine learning,
+                        survival analysis, and schedule optimization for the logistics industry.
+                    </p>
+
+                    <p>
+                        Alongside industry work, I contribute to the LIGO Scientific Collaboration, where I apply
+                        Bayesian inference to black-hole astrophysics. My research focuses on parameter estimation of
+                        black-hole progenitors, especially systems related to the pair-instability mass gap.
+                    </p>
+
+                    <p>
+                        I also enjoy sharing technical knowledge with the developer community. Recent activities include
+                        speaking at PyCon Hong Kong, the first vLLM Hong Kong Meetup, AgentCon Hong Kong, and Hong Kong
+                        Python User Group events.
+                    </p>
+
+                </section>
+
+                <!--
+          - CORE FOCUS AREAS
         -->
 
-        <div class="modal-container" data-modal-container>
+                <section class="service">
 
-          <div class="overlay" data-overlay></div>
+                    <h3 class="h3 service-title">Core Focus Areas</h3>
 
-          <button class="modal-close-btn" data-modal-close-btn>
-            <ion-icon name="close-outline"></ion-icon>
-          </button>
+                    <ul class="service-list">
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./assets/images/icon-application.svg" alt="Data science icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Data Science</h4>
+                                <p class="service-item-text">
+                                    Data analytics, statistical modeling, forecasting, and machine learning for
+                                    real-world problems.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./assets/images/icon-console.svg" alt="Software development icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Software Development</h4>
+                                <p class="service-item-text">
+                                    Backend development, API design, cloud integration, automation, and maintainable
+                                    tooling.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./assets/images/icon-ai.svg" alt="MLOps icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">MLOps</h4>
+                                <p class="service-item-text">
+                                    Model training pipelines, deployment workflows, testing, monitoring, and
+                                    reproducible development.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./assets/images/icon-telescope.svg" alt="Astrophysics icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Astrophysics</h4>
+                                <p class="service-item-text">
+                                    Bayesian inference and statistical modeling for gravitational-wave and black-hole
+                                    astrophysics.
+                                </p>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </section>
+
+                <!--
+          - TECHNICAL SKILLS
+        -->
+
+                <section class="skill">
+
+                    <h3 class="h3 skills-title">Primary Tech Stack</h3>
+
+                    <ul class="skills-list content-card">
+
+                        <li class="skills-item">
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">IDE:</h5>
+                                <data value="80">Visual Studio Code</data>
+                            </div>
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">Languages:</h5>
+                                <data value="80">Python / SQL</data>
+                            </div>
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">Development Tools:</h5>
+                                <data value="80">
+                                    Docker / poetry / git / pylint / mypy / black / isort / pytest / pre-commit /
+                                    PySpark
+                                </data>
+                            </div>
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">Deep Learning:</h5>
+                                <data value="80">PyTorch Lightning / PyTorch / Keras</data>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                    <br>
+
+                    <h3 class="h3 skills-title">Additional Technical Skills</h3>
+
+                    <ul class="skills-list content-card">
+
+                        <li class="skills-item">
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">Languages:</h5>
+                                <data value="80">C++ / C / Go / Bash / R / JavaScript</data>
+                            </div>
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">DevOps:</h5>
+                                <data value="80">Podman / Ansible / Jenkins / Helm / GitHub Actions</data>
+                            </div>
+
+                            <div class="title-wrapper">
+                                <h5 class="h5">AWS:</h5>
+                                <data value="80">Athena / Redshift / SageMaker / VPC / EMR / Lightsail / Bedrock</data>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </section>
+
+                <div class="modal-container" data-modal-container>
+                    <div class="overlay" data-overlay></div>
+
+                    <button class="modal-close-btn" data-modal-close-btn aria-label="Close modal">
+                        <ion-icon name="close-outline"></ion-icon>
+                    </button>
+                </div>
+
+            </article>
+
+            <!--
+        - RESUME
+      -->
+
+            <article class="resume" data-page="resume">
+
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+
+                <!--
+          - PROFESSIONAL EXPERIENCE
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="business-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Professional Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Data Scientist, CPA</h4>
+                            <span>Sep 2025 — Present</span>
+                            <p class="timeline-text">IBM Hong Kong Ltd.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Associate Data Scientist, DSCoE</h4>
+                            <span>Jun 2024 — Sep 2025</span>
+                            <p class="timeline-text">Orient Overseas Container Line Ltd.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Assistant R&amp;D Engineer, ICBT</h4>
+                            <span>Aug 2023 — Jun 2024</span>
+                            <p class="timeline-text">ATAL Building Services Engineering Ltd.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Software Engineer, R&amp;D</h4>
+                            <span>Jun 2022 — Aug 2023</span>
+                            <p class="timeline-text">Sebit Company Ltd.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">AI Developer Intern</h4>
+                            <span>Dec 2021 — Jan 2022</span>
+                            <p class="timeline-text">Flying Milk Tea Ltd.</p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+                <!--
+          - RESEARCH EXPERIENCE
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="planet-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Research Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Research Assistant, Part-time</h4>
+                            <span>Aug 2021 — Jul 2026</span>
+                            <p class="timeline-text">LIGO Scientific Collaboration</p>
+                            <p class="timeline-text">Universidad de Santiago de Compostela</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Research Assistant, Part-time</h4>
+                            <span>Feb 2025 — Aug 2025</span>
+                            <p class="timeline-text">Johns Hopkins University</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Student Researcher / Research Intern</h4>
+                            <span>May 2020 — Dec 2021</span>
+                            <p class="timeline-text">LIGO Scientific Collaboration</p>
+                            <p class="timeline-text">The Chinese University of Hong Kong</p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+                <!--
+          - EDUCATION
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="book-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Education</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Georgia Institute of Technology</h4>
+                            <span>2026 — Present</span>
+                            <p class="timeline-text">Master of Science in Computer Science</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">The University of Texas at Austin</h4>
+                            <span>2024 — 2026</span>
+                            <p class="timeline-text">Master of Science in Data Science</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                University of Hong Kong School of Professional and Continuing Education
+                            </h4>
+                            <span>2022 — 2023</span>
+                            <p class="timeline-text">Advanced Diploma in Financial Technology</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">The Chinese University of Hong Kong</h4>
+                            <span>2018 — 2022</span>
+                            <p class="timeline-text">Bachelor of Science in Physics</p>
+                            <p class="timeline-text">Enrichment Stream in Theoretical Physics</p>
+                            <p class="timeline-text">Minor in Japanese Language</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Tohoku University</h4>
+                            <span>Oct 2021 — Mar 2022</span>
+                            <p class="timeline-text">Special Auditing Student</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Nagoya University</h4>
+                            <span>Apr 2021 — Aug 2021</span>
+                            <p class="timeline-text">Virtual Exchange Student</p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+                <!--
+          - CERTIFICATIONS
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="medal-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Certifications & Specializations</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2025</h4>
+                            <span>Google Project Management Professional Certificate</span>
+                            <p class="timeline-text">Google Career Certificates | Coursera</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2024</h4>
+
+                            <span>Generative AI for Data Scientists Specialization</span>
+                            <p class="timeline-text">IBM | Coursera</p>
+
+                            <br>
+
+                            <span>Generative AI for Software Developers Specialization</span>
+                            <p class="timeline-text">IBM | Coursera</p>
+
+                            <br>
+
+                            <span>Reinforcement Learning Specialization</span>
+                            <p class="timeline-text">University of Alberta | Coursera</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2023</h4>
+                            <span>Data Science for Investment Professionals Specialization</span>
+                            <p class="timeline-text">CFA Institute | Coursera</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2022</h4>
+
+                            <span>Japanese-Language Proficiency Test, JLPT N1</span>
+                            <p class="timeline-text">The Japan Foundation</p>
+
+                            <br>
+
+                            <span>Accelerated Computer Science Fundamentals</span>
+                            <p class="timeline-text">University of Illinois Urbana-Champaign | Coursera</p>
+
+                            <br>
+
+                            <span>DeepLearning.AI TensorFlow Developer Professional Certificate</span>
+                            <p class="timeline-text">DeepLearning.AI | Coursera</p>
+
+                            <br>
+
+                            <span>Google Data Analytics Professional Certificate</span>
+                            <p class="timeline-text">Google Career Certificates | Coursera</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2018</h4>
+                            <span>Certificate in Aviation Studies, Pilot Stream</span>
+                            <p class="timeline-text">University of Hong Kong School of Professional and Continuing
+                                Education</p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+            </article>
+
+            <!--
+        - RESEARCH
+      -->
+
+            <article class="publication" data-page="research">
+
+                <header>
+                    <h2 class="h2 article-title">Research</h2>
+                </header>
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="document-text-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Publications & Technical Reports</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2026</h4>
+
+                            <a href="https://github.com/wyhwong/smolvla-robustness-test/blob/b34223ebbbc2e74e76d123da8b372dc2ddb81f36/report/main.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>[Technical Report] Probing Visual Robustness in VLA Policies</span>
+                            </a>
+                            <p class="timeline-text">Henry W. Y. Wong</p>
+
+                            <br>
+
+                            <a href="https://github.com/wyhwong/snli-hierarchical-classification/blob/398b6af7671b35a0174f4fbb3a6576a513086f6e/report/main.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>[Technical Report] Mitigating Dataset Artifacts in SNLI with Hierarchical
+                                    Classification and Focus Learning</span>
+                            </a>
+                            <p class="timeline-text">Henry W. Y. Wong</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2025</h4>
+
+                            <a href="https://journals.aps.org/prd/abstract/10.1103/qc7y-z9hy" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>[Journal Article] Using overlap of sky localization probability maps for filtering
+                                    potentially lensed pairs of gravitational-wave signals</span>
+                            </a>
+                            <p class="timeline-text">
+                                Henry W. Y. Wong, Lok W. L. Chan, Isaac C. F. Wong, Rico K. L. Lo, Tjonnie G. F. Li
+                            </p>
+
+                            <br>
+
+                            <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0d54" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>[Journal Article] GW241011 and GW241110: Exploring Binary Formation and
+                                    Fundamental Physics with Asymmetric, High-spin Black Hole Coalescences</span>
+                            </a>
+                            <p class="timeline-text">
+                                The LIGO Scientific Collaboration, the Virgo Collaboration, the KAGRA Collaboration
+                            </p>
+
+                            <br>
+
+                            <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0c9c" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>[Journal Article] GW231123: A Binary Black Hole Merger with Total Mass 190–265
+                                    Solar Masses</span>
+                            </a>
+                            <p class="timeline-text">
+                                The LIGO Scientific Collaboration, the Virgo Collaboration, the KAGRA Collaboration
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2024</h4>
+
+                            <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ad90a9" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>[Journal Article] Kicking Time Back in Black-hole Mergers: Ancestral Masses,
+                                    Spins, Birth Recoils, and Hierarchical-formation Viability of GW190521</span>
+                            </a>
+                            <p class="timeline-text">
+                                Carlos Araújo Álvarez, Henry W. Y. Wong, Anna Liu, Juan Calderón Bustillo
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">2023</h4>
+
+                            <a href="https://liftescalatorlibrary.org/paper_indexing/papers/00000536.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>[Conference Paper] Condition-based and Predictive Maintenance Strategy for Lift
+                                    Installations using Big Data Analytics</span>
+                            </a>
+                            <p class="timeline-text">
+                                Jimmy K. K. Chan, Calvin K. F. Leung, Wayne T. H. Wong, Scotty C. H. Kwok, Henry W. Y.
+                                Wong
+                            </p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+            </article>
+
+            <!--
+        - TALKS
+      -->
+
+            <article class="talks" data-page="talks">
+
+                <header>
+                    <h2 class="h2 article-title">Talks</h2>
+                </header>
+
+                <!--
+          - TALKS, WORKSHOPS & TEACHING
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="chatbox-ellipses-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Talks & Workshops</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <a href="https://github.com/wyhwong/AgentCon-Jailbreaking">
+                                <span>[Workshop] Jailbreaking the Ghost: Anatomy of a Secure Agent</span>
+                            </a>
+                            <p class="timeline-text">AgentCon Hong Kong</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <a href="https://github.com/wyhwong/RedHat-vLLM-inferencing">
+                                <span>[Talk] From Offline to Online Inference: Why Serving Is Hard and How vLLM
+                                    Helps</span>
+                            </a>
+                            <p class="timeline-text">vLLM Hong Kong Meetup</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <a href="https://github.com/wyhwong/HKPUG-MCP-Workshop">
+                                <span>[Workshop] A Taste in MCP Architecture</span>
+                            </a>
+                            <p class="timeline-text">Hong Kong Python User Group Workshop</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <a href="https://github.com/wyhwong/PyConHK2024-PyTorch-Lightning">
+                                <span>[Talk] Time to Skip Tedious Steps — Spare Efforts with PyTorch Lightning</span>
+                            </a>
+                            <p class="timeline-text">PyCon Hong Kong 2024
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <a href="https://github.com/wyhwong/HKPUG-Poetry-dependency-management">
+                                <span>[Talk] Dependency Management with Poetry — Simple and Effortless, Yet
+                                    Better</span>
+
+                            </a>
+                            <p class="timeline-text">Open Source Hong Kong x Hong Kong Python User Group Meetup</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <span>[Talk] A Taste of Statistical Modeling</span>
+                            <p class="timeline-text">HKU SPACE Lecture, Big Data Applications and Financial Analytics,
+                                2023 Fall</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <span>[Talk] Using overlap of skymaps for filtering potentially lensed pairs of
+                                gravitational-wave
+                                signals</span>
+                            <p class="timeline-text">
+                                Annual Physics Student Conference 2020, The Chinese University of Hong Kong
+                            </p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+                <!--
+          - COMMUNITY & EVENTS
+        -->
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="people-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Community & Events</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Track Host</h4>
+                            <span>PyCon Hong Kong 2026</span>
+                            <p class="timeline-text">AI and Data Track</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Event Host</h4>
+                            <span>Hong Kong Python User Group Meetup #93</span>
+                            <p class="timeline-text">Byte into Marketing</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Track MC</h4>
+                            <span>PyCon Hong Kong 2025</span>
+                            <p class="timeline-text">Track A</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Event Host</h4>
+                            <span>Hong Kong Python User Group Meetup #91</span>
+                            <p class="timeline-text">Common AI Platform Tool in Enterprise and Python’s Standard Library
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Event Host</h4>
+                            <span>Open Source Hong Kong and Hong Kong Python User Group Meetup #81</span>
+                            <p class="timeline-text">Remote Debugging and Python in Finance</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Exhibitor</h4>
+                            <span>48th International Exhibition of Inventions Geneva</span>
+                            <p class="timeline-text">Intelligent Lift Door Inspector, Silver Medal Winner</p>
+                        </li>
+
+                    </ol>
+
+                </section>
+
+            </article>
+
+            <!--
+            - #PORTFOLIO
+          -->
+
+            <article class="portfolio" data-page="portfolio">
+
+                <header>
+                    <h2 class="h2 article-title">Portfolio</h2>
+                </header>
+
+                <section class="projects">
+
+                    <ul class="filter-list">
+                        <li class="filter-item">
+                            <button class="active" data-filter-btn>all</button>
+                        </li>
+
+                        <li class="filter-item">
+                            <button data-filter-btn>application</button>
+                        </li>
+
+                        <li class="filter-item">
+                            <button data-filter-btn>research</button>
+                        </li>
+
+                        <li class="filter-item">
+                            <button data-filter-btn>presentation-demo</button>
+                        </li>
+
+                        <li class="filter-item">
+                            <button data-filter-btn>other</button>
+                        </li>
+                    </ul>
+
+                    <div class="filter-select-box">
+
+                        <button class="filter-select" data-select>
+
+                            <div class="select-value" data-selecct-value>Select category</div>
+
+                            <div class="select-icon">
+                                <ion-icon name="chevron-down"></ion-icon>
+                            </div>
+
+                        </button>
+
+                        <ul class="select-list">
+                            <li class="select-item">
+                                <button data-select-item>all</button>
+                            </li>
+
+                            <li class="select-item">
+                                <button data-select-item>application</button>
+                            </li>
+
+                            <li class="select-item">
+                                <button data-select-item>research</button>
+                            </li>
+
+                            <li class="select-item">
+                                <button data-select-item>presentation-demo</button>
+                            </li>
+
+                            <li class="select-item">
+                                <button data-select-item>other</button>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <ul class="project-list">
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://github.com/wyhwong/smolvla-robustness-test">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-smolvla.png" alt="vla" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Probing Visual Robustness in VLA Policies</h3>
+                                <p class="project-category">Robotics technical report</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://github.com/wyhwong/snli-hierarchical-classification">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-snli.png" alt="snli" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Mitigating Dataset Artifacts in SNLI</h3>
+                                <p class="project-category">NLP technical report</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="presentation-demo">
+                            <a href="https://github.com/wyhwong/AgentCon-Jailbreaking">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/agentcon.png" alt="agentcon" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Anatomy of a Secure Agent</h3>
+                                <p class="project-category">Code Demo for AgentCon Workshop</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="presentation-demo">
+                            <a href="https://github.com/wyhwong/RedHat-vLLM-inferencing">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/vllm.png" alt="vllm" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Inferencing with vLLM</h3>
+                                <p class="project-category">Code Demo for vLLM Meetup</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="presentation-demo">
+                            <a href="https://github.com/wyhwong/HKPUG-MCP-Workshop">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/mcp.png" alt="mcp" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">A Taste in MCP Architecture</h3>
+                                <p class="project-category">Code Demo for HKPUG Workshop</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="presentation-demo">
+                            <a href="https://github.com/wyhwong/PyConHK2024-PyTorch-Lightning">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/lightning.jpg" alt="lightning" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Training with PyTorch Lightning</h3>
+                                <p class="project-category">Code Demo for PyConHK 2024</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="presentation-demo">
+                            <a href="https://github.com/wyhwong/HKPUG-Poetry-dependency-management">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/poetry.jpg" alt="poetry" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Packaging with Poetry</h3>
+                                <p class="project-category">Code Demo for OSHK Meetup</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="application">
+                            <a href="https://pypi.org/project/classifier_trains/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/pytorch.jpg" alt="pytorch" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Classifier-Trains (Package)</h3>
+                                <p class="project-category">Image classifier trainer</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://pypi.org/project/archeo/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-archeo.jpg" alt="archeo" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Archeo (Package)</h3>
+                                <p class="project-category">Bayesian inferencing for astrophysics</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="application">
+                            <a href="https://github.com/wyhwong/Kaggle-ClimSim-2024">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-leap.jpg" alt="leap" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Atmospheric Physics using AI</h3>
+                                <p class="project-category">Kaggle competition</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="application">
+                            <a href="https://liftescalatorlibrary.org/paper_indexing/abstract_pages/00000536.html">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/lift-symposium.jpg" alt="lift-symposium" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Predictive Maintenance for Lifts</h3>
+                                <p class="project-category">Conference paper</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="application">
+                            <a href="https://github.com/wyhwong/CATBOT">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-catbot.jpg" alt="jupyter" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Crypto Auto Monitoring Bot</h3>
+                                <p class="project-category">Fintech application</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="application">
+                            <a href="https://github.com/wyhwong/TraefikLab">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/jupyter.jpg" alt="jupyter" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Multi-language JupyterLab</h3>
+                                <p class="project-category">Development environment</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://github.com/wyhwong/DriftSim">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-driftsim.jpg" alt="driftsim" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Distinguishability Test of Gravitational Wave</h3>
+                                <p class="project-category">Research in gravitational wave physics</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://github.com/wyhwong/solar-gamma-flux">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-solar.jpg" alt="solar" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Simulation of Solar Atmospheric Gamma Rays</h3>
+                                <p class="project-category">Research in solar physics</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="research">
+                            <a href="https://arxiv.org/abs/2112.05932">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/project-skymap.jpg" alt="skymap" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Skymap Overlap</h3>
+                                <p class="project-category">Research in gravitational wave physics</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item  active" data-filter-item data-category="other">
+                            <a href="https://github.com/wyhwong/pyproj-template">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+                                    <img src="./assets/images/python.jpg" alt="python" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Python Project Template</h3>
+                                <p class="project-category">Software Development</p>
+                            </a>
+                        </li>
+                    </ul>
+
+                </section>
+
+            </article>
+
+            <!--
+            - #UPDATE
+          -->
+
+            <article class="updates" data-page="updates">
+
+                <header>
+                    <h2 class="h2 article-title">Updates</h2>
+                </header>
+
+                <section class="update-posts">
+
+                    <ul class="update-posts-list">
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_great-saturday-at-pycon-hong-kong-at-hong-ugcPost-7527570391809032192-cm_v">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2026-11-14">2026-11-14</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Session Host of the AI and Data Track at PyCon Hong
+                                        Kong 2026</h3>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_just-received-the-grades-for-my-final-semester-share-7496206272644448256-YTor">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Education</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2026-08-17">2026-08-17</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Completion of Master of Science in Data Science</h3>
+                                    <p class="blog-text">University of Texas at Austin</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_agentcon-hongkong-activity-7449469280754221063-n6Tg">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2026-04-11">2026-04-11</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Talk at AgentCon Hong Kong</h3>
+                                    <p class="blog-text">Jailbreaking the Ghost: Anatomy of a Secure Agent.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_vllm-vllm-activity-7436266498580586496-s5Bb">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2026-03-07">2026-03-07</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Talk at the First Hong Kong vLLM Meetup</h3>
+                                    <p class="blog-text">From Offline to Online Inference: Why Serving Is Hard—and How
+                                        vLLM Helps.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://journals.aps.org/prd/abstract/10.1103/qc7y-z9hy">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-12-01">2025-12-01</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Official Publication on Physical Review D</h3>
+                                    <p class="blog-text">Using overlap of sky localization probability maps for
+                                        filtering
+                                        potentially
+                                        lensed pairs of gravitational-wave signals.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0d54">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-10-28">2025-10-28</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Official Publication on The Astrophysical Journal
+                                        Letters</h3>
+                                    <p class="blog-text">GW241011 and GW241110: Exploring Binary Formation and
+                                        Fundamental Physics
+                                        with
+                                        Asymmetric, High-spin Black Hole Coalescences.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0c9c">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-10-27">2025-10-27</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Official Publication on The Astrophysical Journal
+                                        Letters</h3>
+                                    <p class="blog-text">GW231123: A Binary Black Hole Merger with Total Mass 190-265
+                                        Solar Masses.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_pyconhk-pyconhk2025-activity-7383659049004883968-XdWM">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-10-11">2025-10-11</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Track MC at PyCon Hong Kong 2025</h3>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://arxiv.org/abs/2507.08219">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-07-14">2024-07-14</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
+                                    <p class="blog-text">GW231123: a Binary Black Hole Merger with Total Mass 190-265
+                                        Solar Masses.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_mcp-agentic-fastmcp-activity-7344770228087635969-cYSB">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-06-28">2025-06-28</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Talk at Hong Kong Python User Group Workshop</h3>
+                                    <p class="blog-text">A Taste in MCP Architecture.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://www.youtube.com/watch?v=i4D9vV3bhMw">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-03-16">2025-03-16</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">PyConHK 2024 Talk Recording is on YouTube</h3>
+                                    <p class="blog-text">Time to Skip Tedious Steps - Spare Efforts with PyTorch
+                                        Lightning.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_exploring-distribution-of-remnant-properties-activity-7303391428217315328-Una_">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Release</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-03-02">2025-03-02</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">archeo frontend deployed on Streamlit Community Cloud
+                                    </h3>
+                                    <p class="blog-text">Visualization of distributions of black hole merger remnants'
+                                        properties.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_python-opensource-finance-activity-7288869592439955457-xszx">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-01-24">2025-01-24</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Host of OSHK x HK Python User Group Meetup #81</h3>
+                                    <p class="blog-text">Coordination for two talk sessions in remote debugging and
+                                        python in
+                                        finance.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://phys.org/news/2024-12-black-hole-genealogy-ancestors-cosmic.html">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-12-18">2024-12-18</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Press Release on Phys.org</h3>
+                                    <p class="blog-text">Black hole genealogy: A new way to discover 'ancestors' of
+                                        cosmic
+                                        phenomena.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ad90a9">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-12-16">2024-12-16</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Official Publication in The Astrophysical Journal
+                                    </h3>
+                                    <p class="blog-text">Kicking Time Back in Black Hole Mergers: Ancestral Masses,
+                                        Spins, Birth
+                                        Recoils,
+                                        and Hierarchical-formation Viability of GW190521.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://pypi.org/project/archeo/">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Release</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-11-24">2024-11-24</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">First release of archeo</h3>
+                                    <p class="blog-text">A Bayesian framework for estimating natal kick, ancestral
+                                        masses and spins
+                                        of
+                                        black holes.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_pytorchlightning-pyconhk-pyconhk2024-activity-7265783864692740097-z64Z">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Release</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-11-22">2024-11-22</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Released for Lightning Studio Template</h3>
+                                    <p class="blog-text">PyCon HK 2024 - Lightning Demo.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_pytorchlightning-pyconhk-pyconhk2024-activity-7264952671659266048-PDkV">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-11-16">2024-11-16</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Talk at 10th Anniversary of PyCon Hong Kong</h3>
+                                    <p class="blog-text">Time to Skip Tedious Steps - Spare Efforts with PyTorch
+                                        Lightning.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_python-opensource-pyconhk2024-activity-7254651022696988673-QN9Y">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Talk</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-10-22">2024-10-22</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Talk at OSHKxHKPUG Meetup</h3>
+                                    <p class="blog-text">Dependency Management with Poetry - Simple and Effortless, Yet
+                                        Better.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://pypi.org/project/classifier_trains/">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Release</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-09-15">2024-09-15</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">First release of classifier-trains</h3>
+                                    <p class="blog-text">A PyTorch-based deep learning classifier training framework.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://arxiv.org/abs/2404.00720">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-03-31">2024-03-31</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
+                                    <p class="blog-text">Kicking time back in black-hole mergers: Ancestral masses,
+                                        spins, birth
+                                        recoils
+                                        and hierarchical-formation viability of GW190521.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://liftescalatorlibrary.org/paper_indexing/abstract_pages/00000536.html">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2023-09-20">2023-09-20</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Conference paper release for 14th Symposium on Lift &
+                                        Escalator
+                                        Technologies</h3>
+                                    <p class="blog-text">Condition-based and Predictive Maintenance Strategy for Lift
+                                        Installations
+                                        using
+                                        Big Data Analytics.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_career-fintech-activity-7112832884872265728-RfNK">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Achievement</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2023-08-23">2023-08-23</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Affiliation with Institute of Financial Technologists
+                                        of Asia
+                                    </h3>
+                                    <p class="blog-text">Membership as an Associate Financial Technologist.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a
+                                href="https://www.linkedin.com/posts/wyhwong_learning-fintech-ai-activity-7083411945789263872-VaRY">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Education</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2023-06-06">2023-06-06</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Completion of Advanced Diploma in FinTech</h3>
+                                    <p class="blog-text">University of Hong Kong School of Professional and Continuing
+                                        Education.
+                                    </p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://www.info.gov.hk/gia/general/202304/29/P2023042900411.htm">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Exhibition</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2023-06-06">2023-06-06</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Participated as an exhibitor at Geneva Invention 2023
+                                    </h3>
+                                    <p class="blog-text">Intelligent Lift Door Inspector (Sliver Medal Winner).</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="#">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Education</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2022-07-31">2022-07-31</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Completion of Bachelor of Science in Physics</h3>
+                                    <p class="blog-text">The Chinese University of Hong Kong.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="#">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Achievement</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2023-01-06">2022-01-06</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Affiliation with LIGO Scientific Collaboration</h3>
+                                    <p class="blog-text">Undergraduate Membership.</p>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item">
+                            <a href="https://arxiv.org/abs/2112.05932">
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <p class="blog-category">Publication</p>
+                                        <span class="dot"></span>
+                                        <time datetime="2021-12-11">2021-12-11</time>
+                                    </div>
+                                    <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
+                                    <p class="blog-text">Using overlap of sky localization probability maps for
+                                        filtering
+                                        potentially
+                                        lensed pairs of gravitational-wave signals.</p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+
+                </section>
+
+            </article>
 
         </div>
 
-      </article>
+    </main>
 
-      <!--
-        - #RESUME
-      -->
+    <!-- Custom JS -->
+    <script src="./assets/js/script.js"></script>
 
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="business-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Data Scientist</h4>
-              <span>Sep 2025 - Present</span>
-              <p class="timeline-text">IBM Hong Kong Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Research Assistant (Part-time)</h4>
-              <span>Aug 2021 - Present</span>
-              <p class="timeline-text">LIGO Scientific Collaboration</p>
-              <p class="timeline-text">Universidad de Santiago de Compostela</p>
-              <p class="timeline-text">Johns Hopkins University</p>
-              <p class="timeline-text">The Chinese University of Hong Kong</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Associate Data Scientist (non-trainee), DSCoE</h4>
-              <span>Jun 2024 - Sep 2025</span>
-              <p class="timeline-text">Orient Overseas Container Line Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Assistant R&D Engineer, ICBT</h4>
-              <span>Aug 2023 - Jun 2024</span>
-              <p class="timeline-text">ATAL Building Services Engineering Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Software Engineer, R&D</h4>
-              <span>Jun 2022 - Aug 2023</span>
-              <p class="timeline-text">Sebit Company Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Financial Consultant (Freelance)</h4>
-              <span>Jun 2022 - Aug 2023</span>
-              <p class="timeline-text">AIA Group Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">AI Developer Intern</h4>
-              <span>Dec 2021 - Jan 2022</span>
-              <p class="timeline-text">Flying Milk Tea Ltd.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Student Researcher / Research Intern</h4>
-              <span>May 2020 - Dec 2021</span>
-              <p class="timeline-text">LIGO Scientific Collaboration</p>
-              <p class="timeline-text">The Chinese University of Hong Kong</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Georgia Institute of Technology</h4>
-              <span>2026 - Present</span>
-              <p class="timeline-text">Master of Science in Computer Science</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">The University of Texas at Austin</h4>
-              <span>2024 - Present</span>
-              <p class="timeline-text">Master of Science in Data Science</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">University of Hong Kong School of Professional and Continuing Education</h4>
-              <span>2022 - 2023</span>
-              <p class="timeline-text">Advanced Diploma in Financial Technology</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">The Chinese University of Hong Kong</h4>
-              <span>2018 — 2022</span>
-              <p class="timeline-text">Bachelor of Science in Physics</p>
-              <p class="timeline-text">- Enrichment Stream in Theoretical Physics</p>
-              <p class="timeline-text">- Minor in Japanese Language</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Tohoku University</h4>
-              <span>Oct 2021 - Mar 2022</span>
-              <p class="timeline-text">Special Auditing Student</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Nagoya University</h4>
-              <span>Apr 2021 - Aug 2021</span>
-              <p class="timeline-text">Virtual Exchange Student</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="medal-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Certification / Specialization</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2025</h4>
-              <span>Google Project Management Professional Certificate</span>
-              <p class="timeline-text">Google Career Certificates | Coursera</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2024</h4>
-              <span>Generative AI for Data Scientists Specialization</span>
-              <p class="timeline-text">IBM | Coursera</p>
-              <br>
-              <span>Generative AI for Software Developers Specialization</span>
-              <p class="timeline-text">IBM | Coursera</p>
-              <br>
-              <span>Reinforcement Learning Specialization</span>
-              <p class="timeline-text">University of Alberta | Coursera</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2023</h4>
-              <span>Data Science for Investment Professionals Specialization</span>
-              <p class="timeline-text">CFA Institute | Coursera</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2022</h4>
-              <span>Japanese-Language Proficiency Test (JLPT N1)</span>
-              <p class="timeline-text">The Japan Foundation</p>
-              <br>
-              <span>Accelerated Computer Science Fundamentals</span>
-              <p class="timeline-text">University of Illinois Urbana-Champaign | Coursera</p>
-              <br>
-              <span>DeepLearning.AI TensorFlow Developer Professional Certificate</span>
-              <p class="timeline-text">DeepLearning.AI | Coursera</p>
-              <br>
-              <span>Google Data Analytics Professional Certificate</span>
-              <p class="timeline-text">Google Career Certificates | Coursera</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2018</h4>
-              <span>Certificate in Aviation Studies (Pilot Stream)</span>
-              <p class="timeline-text">University of Hong Kong School of Professional and Continuing Education</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-      </article>
-
-      <!--
-        - #PUBLICATION
-      -->
-
-
-      <article class="publication" data-page="pub / talk">
-
-        <header>
-          <h2 class="h2 article-title">Pub / Talk</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="document-text-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Publication</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2025</h4>
-              <span>Using overlap of sky localization probability maps for filtering potentially lensed pairs of gravitational-wave signals</span>
-              <p class="timeline-text">Henry W. Y. Wong, Lok W. L. Chan, Isaac C. F. Wong, Rico K. L. Lo, Tjonnie G. F. Li</p>
-              <br>
-              <span>GW241011 and GW241110: Exploring Binary Formation and Fundamental Physics with Asymmetric, High-spin Black Hole Coalescences</span>
-              <p class="timeline-text">The LIGO Scientific Collaboration, the Virgo Collaboration, the KAGRA Collaboration.</p>
-              <br>
-              <span>GW231123: a Binary Black Hole Merger with Total Mass 190-265 Solar Masses</span>
-              <p class="timeline-text">The LIGO Scientific Collaboration, the Virgo Collaboration, the KAGRA Collaboration.</p>
-              <br>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2024</h4>
-              <span>Kicking time back in black-hole mergers: Ancestral masses, spins, birth recoils and hierarchical-formation viability of GW190521</span>
-              <p class="timeline-text">Carlos Araújo Álvarez, Henry W.Y. Wong, Anna Liu, Juan Calderón Bustillo</p>
-              <br>
-            </li>
-            
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">2023</h4>
-              <span>Condition-based and Predictive Maintenance Strategy for Lift Installations using Big Data Analytics</span>
-              <p class="timeline-text">Jimmy K.K. Chan, Calvin K.F. Leung, Wayne T.H. Wong, Scotty C.H. Kwok and and Henry W. Y. Wong</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="chatbox-ellipses-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Talk / Exhibition</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Speaker</h4>
-              <span>AgentCon Hong Kong</span>
-              <p class="timeline-text">Jailbreaking the Ghost: Anatomy of a Secure Agent</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Speaker</h4>
-              <span>vLLM Hong Kong Meetup</span>
-              <p class="timeline-text">From Offline to Online Inference: Why Serving is Hard and How vLLM Helps</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Main Instructor</h4>
-              <span>Hong Kong Python User Group Workshop #2</span>
-              <p class="timeline-text">A Taste in MCP Architecture</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Speaker</h4>
-              <span>PyCon Hong Kong 2024</span>
-              <p class="timeline-text">Time to Skip Tedious Steps - Spare Efforts with PyTorch Lightning</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Guest Speaker</h4>
-              <span>Open Source Hong Kong x Hong Kong Python User Group Meetup (Oct 2024)</span>
-              <p class="timeline-text">Dependency Management with Poetry - Simple and Effortless, Yet Better</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Guest Speaker</h4>
-              <span>HKU SPACE Lecture (Big Data Applications and Financial Analytics, 2023 Fall)</span>
-              <p class="timeline-text">A Taste of Statistical Modeling</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Exhibitor</h4>
-              <span>48th International Exhibition of Inventions Geneva</span>
-              <p class="timeline-text">Intelligent Lift Door Inspector (Sliver Medal Winner)</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Speaker</h4>
-              <span>Annual Physics Student Conference 2020, The Chinese University of Hong Kong</span>
-              <p class="timeline-text">Using overlap of skymaps for filtering potentially lensed pairs of gravitational-wave signals</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="chatbox-ellipses-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Events</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Event Host</h4>
-              <span>Hong Kong Python User Group Meetup #93</span>
-              <p class="timeline-text">Byte into Marketing</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Track MC</h4>
-              <span>PyCon Hong Kong 2025</span>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Event Host</h4>
-              <span>Hong Kong Python User Group Meetup #91</span>
-              <p class="timeline-text">Common AI Platform Tool in Enterprise and Python’s Standard Library</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Event Host</h4>
-              <span>Open Source Hong Kong and Hong Kong Python User Group Meetup #81</span>
-              <p class="timeline-text">Remote Debugging and Python in Finance</p>
-            </li>
-
-          </ol>
-
-        </section>
-
-      </article>
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-            <li class="filter-item">
-              <button class="active" data-filter-btn>all</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>data-science</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>astrophysics</button>
-            </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>code-demo-for-talk</button>
-              </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>other</button>
-            </li>
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-              <li class="select-item">
-                <button data-select-item>all</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>data-science</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>astrophysics</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>code-demo-for-talk</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>other</button>
-              </li>
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="code-demo-for-talk">
-              <a href="https://github.com/wyhwong/HKPUG-MCP-Workshop">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/mcp.png" alt="mcp" loading="lazy">
-                </figure>
-                <h3 class="project-title">A Taste in MCP Architecture</h3>
-                <p class="project-category">Code Demo for HKPUG Workshop</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="code-demo-for-talk">
-              <a href="https://github.com/wyhwong/PyConHK2024-PyTorch-Lightning">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/lightning.jpg" alt="lightning" loading="lazy">
-                </figure>
-                <h3 class="project-title">Training with PyTorch Lightning</h3>
-                <p class="project-category">Code Demo for PyConHK 2024</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="code-demo-for-talk">
-              <a href="https://github.com/wyhwong/HKPUG-Poetry-dependency-management">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/poetry.jpg" alt="poetry" loading="lazy">
-                </figure>
-                <h3 class="project-title">Packaging with Poetry</h3>
-                <p class="project-category">Code Demo for OSHK Meetup</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data-science">
-              <a href="https://pypi.org/project/classifier_trains/">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/pytorch.jpg" alt="pytorch" loading="lazy">
-                </figure>
-                <h3 class="project-title">Classifier-Trains (Package)</h3>
-                <p class="project-category">Deep Learning, Computer Vision</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="astrophysics">
-              <a href="https://pypi.org/project/archeo/">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-archeo.jpg" alt="archeo" loading="lazy">
-                </figure>
-                <h3 class="project-title">Archeo (Package)</h3>
-                <p class="project-category">Astrophysics, Bayesian Statistics</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data-science">
-              <a href="https://github.com/wyhwong/Kaggle-ClimSim-2024">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-leap.jpg" alt="leap" loading="lazy">
-                </figure>
-                <h3 class="project-title">Atmospheric Physics using AI</h3>
-                <p class="project-category">Data Science, Earth Science</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data-science">
-              <a href="https://liftescalatorlibrary.org/paper_indexing/abstract_pages/00000536.html">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/lift-symposium.jpg" alt="lift-symposium" loading="lazy">
-                </figure>
-                <h3 class="project-title">Predictive Maintenance for Lifts</h3>
-                <p class="project-category">Data Science, Time Series</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data-science">
-              <a href="https://github.com/wyhwong/CATBOT">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-catbot.jpg" alt="jupyter" loading="lazy">
-                </figure>
-                <h3 class="project-title">Crypto Auto Monitoring Bot</h3>
-                <p class="project-category">Data Science, FinTech</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data-science">
-              <a href="https://github.com/wyhwong/TraefikLab">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/jupyter.jpg" alt="jupyter" loading="lazy">
-                </figure>
-                <h3 class="project-title">Multi-language JupyterLab</h3>
-                <p class="project-category">Data Science</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="astrophysics">
-              <a href="https://github.com/wyhwong/DriftSim">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-driftsim.jpg" alt="driftsim" loading="lazy">
-                </figure>
-                <h3 class="project-title">Distinguishability Test of Gravitational Wave</h3>
-                <p class="project-category">Astrophysics, Bayesian Statistics</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="astrophysics">
-              <a href="https://github.com/wyhwong/solar-gamma-flux">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-solar.jpg" alt="solar" loading="lazy">
-                </figure>
-                <h3 class="project-title">Simulation of Solar Atmospheric Gamma Rays</h3>
-                <p class="project-category">Astrophysics, Simulation</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="astrophysics">
-              <a href="https://arxiv.org/abs/2112.05932">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-skymap.jpg" alt="skymap" loading="lazy">
-                </figure>
-                <h3 class="project-title">Skymap Overlap</h3>
-                <p class="project-category">Astrophysics, Bayesian Statistics</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="other">
-              <a href="https://github.com/wyhwong/pyproj-template">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/python.jpg" alt="python" loading="lazy">
-                </figure>
-                <h3 class="project-title">Python Project Template</h3>
-                <p class="project-category">Software Development</p>
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #UPDATE
-      -->
-
-      <article class="update" data-page="update">
-
-        <header>
-          <h2 class="h2 article-title">Update</h2>
-        </header>
-
-        <section class="update-posts">
-
-          <ul class="update-posts-list">
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_agentcon-hongkong-activity-7449469280754221063-n6Tg">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2026-04-11">2026-04-11</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Talk at AgentCon Hong Kong</h3>
-                  <p class="blog-text">Jailbreaking the Ghost: Anatomy of a Secure Agent.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_vllm-vllm-activity-7436266498580586496-s5Bb">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2026-03-07">2026-03-07</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Talk at the First Hong Kong vLLM Meetup</h3>
-                  <p class="blog-text">From Offline to Online Inference: Why Serving Is Hard—and How vLLM Helps.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://journals.aps.org/prd/abstract/10.1103/qc7y-z9hy">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-12-01">2025-12-01</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Official Publication on Physical Review D</h3>
-                  <p class="blog-text">Using overlap of sky localization probability maps for filtering potentially lensed pairs of gravitational-wave signals.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0d54">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-10-28">2025-10-28</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Official Publication on The Astrophysical Journal Letters</h3>
-                  <p class="blog-text">GW241011 and GW241110: Exploring Binary Formation and Fundamental Physics with Asymmetric, High-spin Black Hole Coalescences.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://iopscience.iop.org/article/10.3847/2041-8213/ae0c9c">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-10-27">2025-10-27</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Official Publication on The Astrophysical Journal Letters</h3>
-                  <p class="blog-text">GW231123: A Binary Black Hole Merger with Total Mass 190-265 Solar Masses.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_pyconhk-pyconhk2025-activity-7383659049004883968-XdWM">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-10-11">2025-10-11</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Track MC at PyCon Hong Kong 2025</h3>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://arxiv.org/abs/2507.08219">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-07-14">2024-07-14</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
-                  <p class="blog-text">GW231123: a Binary Black Hole Merger with Total Mass 190-265 Solar Masses.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_mcp-agentic-fastmcp-activity-7344770228087635969-cYSB">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-06-28">2025-06-28</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Talk at Hong Kong Python User Group Workshop</h3>
-                  <p class="blog-text">A Taste in MCP Architecture.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.youtube.com/watch?v=i4D9vV3bhMw">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-03-16">2025-03-16</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">PyConHK 2024 Talk Recording is on YouTube</h3>
-                  <p class="blog-text">Time to Skip Tedious Steps - Spare Efforts with PyTorch Lightning.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_exploring-distribution-of-remnant-properties-activity-7303391428217315328-Una_">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Release</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-03-02">2025-03-02</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">archeo frontend deployed on Streamlit Community Cloud</h3>
-                  <p class="blog-text">Visualization of distributions of black hole merger remnants' properties.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_python-opensource-finance-activity-7288869592439955457-xszx">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-01-24">2025-01-24</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Host of OSHK x HK Python User Group Meetup #81</h3>
-                  <p class="blog-text">Coordination for two talk sessions in remote debugging and python in finance.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://phys.org/news/2024-12-black-hole-genealogy-ancestors-cosmic.html">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-12-18">2024-12-18</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Press Release on Phys.org</h3>
-                  <p class="blog-text">Black hole genealogy: A new way to discover 'ancestors' of cosmic phenomena.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ad90a9">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-12-16">2024-12-16</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Official Publication in The Astrophysical Journal</h3>
-                  <p class="blog-text">Kicking Time Back in Black Hole Mergers: Ancestral Masses, Spins, Birth Recoils, and Hierarchical-formation Viability of GW190521.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://pypi.org/project/archeo/">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Release</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-11-24">2024-11-24</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">First release of archeo</h3>
-                  <p class="blog-text">A Bayesian framework for estimating natal kick, ancestral masses and spins of black holes.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_pytorchlightning-pyconhk-pyconhk2024-activity-7265783864692740097-z64Z">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Release</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-11-22">2024-11-22</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Released for Lightning Studio Template</h3>
-                  <p class="blog-text">PyCon HK 2024 - Lightning Demo.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_pytorchlightning-pyconhk-pyconhk2024-activity-7264952671659266048-PDkV">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-11-16">2024-11-16</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Talk at 10th Anniversary of PyCon Hong Kong</h3>
-                  <p class="blog-text">Time to Skip Tedious Steps - Spare Efforts with PyTorch Lightning.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_python-opensource-pyconhk2024-activity-7254651022696988673-QN9Y">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Talk</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-10-22">2024-10-22</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Talk at OSHKxHKPUG Meetup</h3>
-                  <p class="blog-text">Dependency Management with Poetry - Simple and Effortless, Yet Better.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://pypi.org/project/classifier_trains/">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Release</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-09-15">2024-09-15</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">First release of classifier-trains</h3>
-                  <p class="blog-text">A PyTorch-based deep learning classifier training framework.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://arxiv.org/abs/2404.00720">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-03-31">2024-03-31</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
-                  <p class="blog-text">Kicking time back in black-hole mergers: Ancestral masses, spins, birth recoils and hierarchical-formation viability of GW190521.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://liftescalatorlibrary.org/paper_indexing/abstract_pages/00000536.html">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2023-09-20">2023-09-20</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Conference paper release for 14th Symposium on Lift & Escalator Technologies</h3>
-                  <p class="blog-text">Condition-based and Predictive Maintenance Strategy for Lift Installations using Big Data Analytics.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_career-fintech-activity-7112832884872265728-RfNK">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Achievement</p>
-                    <span class="dot"></span>
-                    <time datetime="2023-08-23">2023-08-23</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Affiliation with Institute of Financial Technologists of Asia</h3>
-                  <p class="blog-text">Membership as an Associate Financial Technologist.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.linkedin.com/posts/wyhwong_learning-fintech-ai-activity-7083411945789263872-VaRY">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Education</p>
-                    <span class="dot"></span>
-                    <time datetime="2023-06-06">2023-06-06</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Completion of Advanced Diploma in FinTech</h3>
-                  <p class="blog-text">University of Hong Kong School of Professional and Continuing Education.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://www.info.gov.hk/gia/general/202304/29/P2023042900411.htm">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Exhibition</p>
-                    <span class="dot"></span>
-                    <time datetime="2023-06-06">2023-06-06</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Participated as an exhibitor at Geneva Invention 2023</h3>
-                  <p class="blog-text">Intelligent Lift Door Inspector (Sliver Medal Winner).</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Education</p>
-                    <span class="dot"></span>
-                    <time datetime="2022-07-31">2022-07-31</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Completion of Bachelor of Science in Physics</h3>
-                  <p class="blog-text">The Chinese University of Hong Kong.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Achievement</p>
-                    <span class="dot"></span>
-                    <time datetime="2023-01-06">2022-01-06</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Affiliation with LIGO Scientific Collaboration</h3>
-                  <p class="blog-text">Undergraduate Membership.</p>
-                </div>
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://arxiv.org/abs/2112.05932">
-                <div class="blog-content">
-                  <div class="blog-meta">
-                    <p class="blog-category">Publication</p>
-                    <span class="dot"></span>
-                    <time datetime="2021-12-11">2021-12-11</time>
-                  </div>
-                  <h3 class="h3 blog-item-title">Preprint release on arXiv</h3>
-                  <p class="blog-text">Using overlap of sky localization probability maps for filtering potentially lensed pairs of gravitational-wave signals.</p>
-                </div>
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d236161.13718184884!2d113.96289142690935!3d22.352957929529136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403fefda2ea2807%3A0x486db43574f494da!2sHong%20Kong!5e0!3m2!1sen!2shk!4v1721411843095!5m2!1sen!2shk"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Drop me a message</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Your name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Your email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message (Not Ready yet :D)</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
-  </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons/ionicons.js"></script>
 
 </body>
 
